@@ -1,0 +1,37 @@
+---
+title: Contacts
+description: See every customer SendWise can message, their consent and their history.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+The **Contacts** page lists every customer SendWise knows a WhatsApp number for: from orders, checkouts, storefront sign-ups and messages.
+
+<Screenshot id="contacts-list" alt="The Contacts page with consent counts, filters and the contact list" hint="Contacts page with the consent count cards, filters and 8-10 rows" />
+
+## Consent counts
+Cards at the top show how many contacts are **Opted in** (can receive campaigns), **Opted out** (order updates only) and **No consent** (order updates only). A **Pending** card appears only if any contacts are pending. Click a card to filter the list.
+
+## Find contacts
+- Search by name or number.
+- Filter by consent (**All consent** or a status) and by source (**All sources**, or where the consent came from). Click **Apply**, or **Clear** to reset.
+
+The list shows each customer (name and masked number), **Consent**, **Source**, **Consent updated**, **Last messaged** and **Orders**.
+
+## Send a campaign to chosen contacts
+Tick contacts (only opted-in ones can be ticked, up to 1,000, across pages), then click **Create campaign**. The campaign page opens with them already chosen.
+
+## A contact's page
+Click a customer to see:
+- **Marketing consent**: their status, where it came from and when it changed. Click **Opt out of marketing** to stop campaigns to them.
+- **Consent history**: the most recent 50 changes.
+- **Profile**: WhatsApp number, email, when they were added, last messaged, orders, order value and back-in-stock requests.
+- Buttons: **Open conversation** (Inbox) and **View in Shopify**.
+
+<Screenshot id="contact-detail" alt="A contact's page with consent, history and profile" hint="Contact detail page for a sample opted-in customer" />
+
+:::note
+You can opt a customer **out**, but not **in**. Customers opt in themselves, through the opt-in widget on your store. This protects you from sending marketing to people who never agreed.
+:::

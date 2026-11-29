@@ -1,0 +1,54 @@
+---
+title: Create a campaign
+description: Send an announcement, discount coupon or product promotion to your opted-in customers.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+A **campaign** is a WhatsApp message you send to a group of customers, for example a sale announcement, a discount code or new products. Campaigns only go to customers who **opted in** to WhatsApp marketing.
+
+Go to **Campaigns** and click **Create campaign**. The right side of the page shows a live **Message preview**.
+
+<Screenshot id="campaign-compose" alt="The Send WhatsApp campaign page with the goal cards and message preview" hint="New campaign page: step 1 goal cards and the preview panel" />
+
+## 1. What's the goal of this campaign?
+- **Announcement / promotion**: share news, a sale or a new collection.
+- **Discount coupon**: send a discount code customers copy with one tap. The discount is created in Shopify when you send.
+- **Product promotion**: feature one or more products with a buy link.
+
+## 2. Choose a message
+Pick an approved **Message template** for that goal. Templates that aren't ready are listed under **Not ready yet**, for example "waiting for WhatsApp approval". No template yet? Click **Create … template**.
+
+## 3. Details
+**Announcement and coupon:**
+- **Use each customer's name** (on by default): each recipient's name is filled in. Set the fallback under **If a customer has no saved name, use:** (default "there").
+- Fill in any other values the template needs.
+- Coupons: see [Discount coupons](/campaigns/coupons-and-products/).
+
+**Product promotion:** click to add products. See [Product campaigns](/campaigns/coupons-and-products/#product-campaigns).
+
+## 4. Who should receive it?
+Choose an audience. See [Audiences](/campaigns/audiences/). The review box then shows:
+- how many customers will receive it, and the estimated cost,
+- how many in the audience aren't opted in and won't get it,
+- how many are skipped because of your [frequency cap](/results/quality/).
+
+<Screenshot id="campaign-review" alt="The audience step with the recipient count, estimated cost and frequency cap note" hint="Step 4 with a segment chosen: 'N contacts will receive it', ~cost, breakdown" />
+
+## 5. Name and send
+- **Campaign name**: only you see it.
+- **When should it send?**: **Send now**, or **Schedule for later** with a date and a time in **your store's time zone**.
+- Click **Send campaign** or **Schedule campaign**.
+
+## What happens next
+- The campaign appears on the **Campaigns** page as **Sending** or **Scheduled**.
+- At send time, SendWise fixes the recipient list and checks consent again. Anyone who has opted out since is skipped, and so is anyone at the frequency cap.
+- It's marked **Sent** once every message has gone out.
+
+See [Manage campaigns](/campaigns/manage-campaigns/) to pause, resume or cancel.
+
+:::tip
+Draft campaigns from your phone with the [Copilot](/copilot/campaign-drafts/): *"Send the summer sale to everyone at 10am Saturday."*
+:::

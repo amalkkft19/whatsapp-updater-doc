@@ -1,0 +1,34 @@
+---
+title: Abandoned cart reminder
+description: Remind shoppers who left checkout, with a link straight back to their cart.
+sidebar:
+  order: 4
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+When a shopper starts checkout but doesn't finish, SendWise can send a WhatsApp reminder with a link back to their cart.
+
+## Set the wait
+On the **Automations** page, choose how long to wait before the reminder: **5 minutes**, **30 minutes**, **1 hour** (default), **3 hours** or **24 hours**.
+
+<Screenshot id="automation-abandoned-cart" alt="The Abandoned cart reminder row with the wait picker" hint="Automations page, Cart group: abandoned cart row with the wait select open" />
+
+## What's in the message
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Checkout link (back to their cart) |
+
+When creating the template, you can start from **Reminder 1 (soft nudge)** or **Reminder 2 (with urgency)**.
+
+## When it's sent, and when it isn't
+- Only to shoppers who **opted in** to WhatsApp marketing. It's a marketing message.
+- **Not** sent if they finish the order before the wait is over.
+- At most **once per checkout**.
+- If the shopper adds their phone number later in checkout, the reminder is scheduled then.
+- Reminders don't count toward your [frequency cap](/results/quality/).
+
+## Results
+Orders from the reminder's link count as revenue from WhatsApp. See [Analytics](/results/analytics/). To reach shoppers again after a few days, use the **Abandoned carts** [smart audience](/campaigns/audiences/) in a campaign.

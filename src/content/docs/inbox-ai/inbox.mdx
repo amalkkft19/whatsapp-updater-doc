@@ -1,0 +1,85 @@
+---
+title: Your WhatsApp inbox
+description: Read and answer customer WhatsApp messages, send templates when the 24-hour window is closed, and work with AI suggestions.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+The **Inbox** shows every customer who has messaged your store's WhatsApp number. You can read conversations, reply, and, if the AI assistant is on, check and send its suggested replies.
+
+<Screenshot id="inbox-overview" alt="The SendWise Inbox with the conversation list on the left and an open conversation on the right" hint="Inbox with 5-6 conversations: one unread, one 'Handed off', one 'AI draft'; a thread open on the right" />
+
+## The conversation list
+
+Conversations are sorted with the newest activity at the top.
+
+- **Search**: type a name or part of a phone number (at least 3 digits).
+- **Filters**: **All**, **Unread**, **Open**, **Closed** and **Handed off**. **Handed off** appears when the AI assistant is on or when chats are waiting for your team.
+
+Each row can show these badges:
+
+| Badge | Meaning |
+|---|---|
+| **New** | The customer wrote and nobody has opened the chat since. Opening it marks it read. |
+| **Open** / **Closed** | Whether the 24-hour customer service window is open. See below. |
+| **Handed off** | The AI passed this chat to your team. |
+| **AI draft** | The AI has a suggested reply waiting for you. |
+| **AI paused** | You turned the AI off for this customer. |
+
+## The 24-hour window
+
+WhatsApp lets you reply freely for **24 hours after the customer's last message**. The top of each conversation shows **Open · 5h 12m left** or **Window closed**.
+
+- **Window open:** type in **Type a reply…** and send.
+- **Window closed:** you can only send an **approved template**. Click **Send template**, pick the template, fill in its values (the customer's name is filled in for you) and click **Send template**. When the customer replies, the window opens again.
+
+<Screenshot id="inbox-window-closed" alt="A conversation with the customer service window closed and the Send template button" hint="Thread with 'Window closed' badge and the 'Customer service window closed' panel; ideally also the Send template modal" />
+
+:::note
+If you have no approved templates yet, the button is disabled. Create one on the **Templates** page and wait for WhatsApp to approve it.
+:::
+
+## Messages in a conversation
+
+- Messages are grouped by day (**Today**, **Yesterday**, then dates).
+- Template messages show **Template · [name]**.
+- Replies written by the AI have an **AI** badge.
+- Your messages show their status: **Sending**, **Sent**, **Delivered**, **Read** or **Failed**.
+- The latest 50 messages are shown.
+
+### Photos and voice notes
+Photos and voice notes from customers open inside the conversation. SendWise doesn't store them: they're loaded from WhatsApp, which keeps them for **7 days**. After that you'll see "This photo is no longer available".
+
+:::caution
+The AI doesn't answer voice notes yet. Listen to them and reply yourself.
+:::
+
+## AI suggestions
+
+When the AI assistant is in **Suggest replies** or **Auto-reply** mode, it may leave a suggested reply in the conversation, marked **AI suggestion**.
+
+- **Send**: sends it as it is.
+- **Edit**: puts the text in the reply box so you can change it before sending.
+- **Discard**: throws it away.
+
+If you type your own reply instead, the suggestion is dropped. A suggestion also disappears if the customer writes again (the AI makes a new one) or when the 24-hour window closes.
+
+<Screenshot id="inbox-ai-suggestion" alt="An AI suggested reply with Send, Edit and Discard buttons" hint="Thread with the 'AI suggestion' card showing Discard / Edit / Send" />
+
+Order summaries the AI prepares (see [Orders in the chat](/inbox-ai/order-in-chat/)) go with **Confirm order** and **Cancel** buttons only if you send them unedited.
+
+## Pause the AI for one customer
+
+Click **Pause AI** at the top of a conversation to keep the AI out of that chat completely. Click **Resume AI** to go back to your shop's AI setting.
+
+**View customer** opens the customer in your Shopify admin.
+
+## Chats handed to your team
+
+When the AI hands a chat over, a banner explains why, for example **Handed to your team: Refund or return request**. While a chat is handed off, the AI only suggests replies there.
+
+Click **Hand back to AI** when you're done. A handoff also ends by itself if the customer writes again after 24 hours or more of silence.
+
+See [When the AI hands over to your team](/inbox-ai/handoffs/).

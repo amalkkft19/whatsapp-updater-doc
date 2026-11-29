@@ -1,0 +1,35 @@
+---
+title: Coupons and product campaigns
+description: Send real Shopify discount codes and promote products with buy links.
+sidebar:
+  order: 3
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+## Discount coupons
+
+With a **Discount coupon** campaign, SendWise creates a real Shopify discount code for you and puts it in the message with a **Copy code** button.
+
+Under **Discount**, fill in:
+- **Discount code**: 3 to 30 letters, numbers, hyphens or underscores, for example SUMMER20. It's turned into capitals automatically. One shared code for every customer.
+- **Discount type**: **Percentage off** (up to 100) or **Fixed amount off**, and its value.
+- **Expiry (optional)**: the code works until the **end of that day in your store's time zone**. It must be after the campaign is sent.
+
+The discount is created in Shopify **when you click Send** (or Schedule). It applies to all products and customers. You'll find it under **Discounts** in Shopify.
+
+<Screenshot id="campaign-coupon" alt="The Discount section of a coupon campaign" hint="New campaign, Discount coupon: code, type, value and expiry filled in" />
+
+## Product campaigns
+
+With a **Product promotion** campaign:
+1. Choose a product template. Its type decides how many products to pick (see [Product message templates](/templates/product-templates/)).
+2. Click to open **Add products**, search, and add them. Sold-out products can't be picked. For carousels, products without a photo can't be picked either.
+   - **Multiple products**: 2 to 10.
+   - **Carousel**: exactly the template's number of cards.
+   - **Single product (direct checkout)**: choose a specific variant and quantity.
+3. **Add a discount (optional)**: percentage or amount off, plus a code such as WEEKEND10 and an optional expiry. Buy links apply the discount automatically, and prices show the discount.
+
+Every customer gets their own tracked buy link, so orders are credited to the campaign.
+
+<Screenshot id="campaign-products" alt="Choosing products for a carousel campaign" hint="New campaign, Product promotion: Add products modal with 3 products picked" />

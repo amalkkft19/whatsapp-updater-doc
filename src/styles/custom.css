@@ -1,0 +1,26 @@
+:root {
+  --sl-color-accent-low: #ccfbf1;
+  --sl-color-accent: #0f766e;
+  --sl-color-accent-high: #115e59;
+  --sl-font: "Inter", system-ui, sans-serif;
+}
+:root[data-theme="dark"] {
+  --sl-color-accent-low: #134e4a;
+  --sl-color-accent: #2dd4bf;
+  --sl-color-accent-high: #ccfbf1;
+}
+
+/* Screenshot slot (see Screenshot.astro) */
+.shot-slot {
+  border: 2px dashed var(--sl-color-accent);
+  border-radius: 12px;
+  background: var(--sl-color-accent-low);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+}
+.shot-slot strong { display: block; margin-bottom: 0.25rem; }
+.shot-slot code { font-size: 0.85em; }
+figure.shot { margin: 1.5rem 0; }
+figure.shot img { border: 1px solid var(--sl-color-gray-5); border-radius: 10px; }
+figure.shot figcaption { font-size: 0.85rem; color: var(--sl-color-gray-3); margin-top: 0.5rem; }

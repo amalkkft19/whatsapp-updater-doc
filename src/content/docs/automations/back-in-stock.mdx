@@ -1,0 +1,37 @@
+---
+title: Back-in-stock alerts
+description: Let shoppers ask to be told on WhatsApp when a sold-out product is back.
+sidebar:
+  order: 6
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+Shoppers who find a product sold out can tap **Notify me on WhatsApp**. When it's back in stock, SendWise sends them one message.
+
+## Set it up
+1. Add the **Notify me on WhatsApp** block to your product page. See [Back-in-stock block](/storefront/back-in-stock-block/).
+2. Create and approve a **Back-in-stock alert** template.
+3. On the **Automations** page, assign the template to **Back-in-stock alert**. This turns it on.
+
+## The message
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Product name |
+| `{{3}}` | Product link |
+
+The template's button can open the restocked product automatically, or a custom link.
+
+<Screenshot id="back-in-stock-alert-phone" alt="A back-in-stock alert on a customer's phone with a button to the product" hint="Test phone: back-in-stock alert with the product button" />
+
+## How it works
+- Each customer gets **one alert per request**, and never twice for the same restock.
+- A request waits up to **90 days**.
+- If the automation is off when the product comes back, requests keep waiting for the next restock.
+- Signing up counts as consent for **this one alert only**. It doesn't opt the shopper in to your campaigns.
+- Alerts don't count toward your frequency cap.
+
+## Results
+On **Analytics → Automations** you'll see **Requests received**, **Still waiting**, **Alerts sent**, **Bought after alert**, and a **Most wanted** list of products shoppers are waiting for. Customers still waiting can also be reached with the **Waiting for a product** [smart audience](/campaigns/audiences/).

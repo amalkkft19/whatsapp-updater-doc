@@ -1,0 +1,44 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  /** File name in src/assets/screenshots without extension, e.g. "home-setup-guide". */
+  id: string;
+  /** What the screenshot shows, for screen readers. */
+  alt: string;
+  /** Shown under the image. */
+  caption?: string;
+  /** Developer note: what to capture. Only shown in the empty slot. */
+  hint?: string;
+}
+
+const { id, alt, caption, hint } = Astro.props;
+
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  "/src/assets/screenshots/*.{png,jpg,jpeg,webp}",
+);
+const path = Object.keys(files).find(
+  (p) => p.split("/").pop()?.replace(/\.[^.]+$/, "") === id,
+);
+const image = path ? (await files[path]()).default : null;
+
+const showSlot =
+  !image && (import.meta.env.DEV || import.meta.env.PUBLIC_SHOW_SCREENSHOT_SLOTS === "true");
+---
+
+{image && (
+  <figure class="shot">
+    <Image src={image} alt={alt} widths={[640, 960, 1280]} sizes="(max-width: 800px) 100vw, 800px" />
+    {caption && <figcaption>{caption}</figcaption>}
+  </figure>
+)}
+
+{showSlot && (
+  <div class="shot-slot" role="note">
+    <strong>📷 Screenshot needed: <code>{id}</code></strong>
+    {hint && <span>{hint}</span>}
+    <br />
+    <small>Save it as <code>src/assets/screenshots/{id}.png</code>. Only visible in developer mode.</small>
+  </div>
+)}

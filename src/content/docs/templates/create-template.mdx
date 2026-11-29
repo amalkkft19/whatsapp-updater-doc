@@ -1,0 +1,57 @@
+---
+title: Create a template
+description: Step-by-step through the template editor, from purpose to submitting for approval.
+sidebar:
+  order: 2
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+Click **Create automation template** or **Create campaign template** on the Templates page. The editor shows a **Live preview** of the message as you type.
+
+<Screenshot id="template-editor" alt="The template editor with the message body and live preview" hint="Template editor, automation template: body with variables, live preview on the right" />
+
+## 1. What is this template for?
+Choose **Automation** or **Campaign**.
+- For an **automation**, pick the **Automation event**, for example Order confirmation. Some events offer starter versions, such as **Standard** and **Concise**.
+- For a **campaign**, pick the goal: **Announcement / promotion**, **Discount coupon** or **Product promotion**. See [Product message templates](/templates/product-templates/) for the last one.
+
+## 2. Name
+Up to 60 characters. Only you see this name, customers never do. Each template needs its own name.
+
+## 3. Language
+The language the message is written in, chosen from WhatsApp's list. The default is **English (US)**. It doesn't translate anything. It tells WhatsApp which language you wrote in. You can't change it after submitting.
+
+## 4. Write the message
+- **Header (optional)**: **None**, **Text** (up to 60 characters) or **Image** (a public image URL). Campaign templates can greet the customer by name in the header with **+ Customer name**.
+- **Message body**: up to 1,024 characters. Use **Insert variable** to add blanks like `{{1}}`. The editor shows what each one is filled with.
+- **Example values**: one example per blank, separated by commas, for WhatsApp's review. Customers never see these.
+- **Footer (optional)**: for example "To opt-out, type STOP".
+
+Or let the AI write it. See [Write with AI](/templates/ai-writer/).
+
+## 5. Buttons
+- **Order updates** (confirmation, cash on delivery, shipping, payment, refund, COD reminder) are plain messages with no buttons.
+- Other automations and campaigns can have:
+  - **Link**: a button label and a web address starting with https://
+  - **Quick replies**: up to 3 short reply buttons
+- **Back-in-stock** and **Review request** templates can link to the product automatically, or to a custom link. Review requests can have a second link button.
+- **Discount coupon** campaigns get a **Copy code** button. You enter a **Sample code** for WhatsApp's review, and the real code is created when you send the campaign.
+
+## 6. Save or submit
+- **Save draft**: saves without sending to WhatsApp. Works before you've connected WhatsApp.
+- **Submit for approval**: sends it to WhatsApp. You'll see **Waiting for WhatsApp approval**.
+
+After approval the template is **Ready to use**. Approved templates can't be edited. Duplicate them to make changes.
+
+## Common errors
+
+| Error | Fix |
+|---|---|
+| "WhatsApp doesn't allow a message to start with a variable" (or end with one) | Add a word before the first blank (for example "Hi `{{1}}`") or after the last one. |
+| "Variables must be numbered from `{{1}}` with no gaps" | Use `{{1}}`, `{{2}}`, `{{3}}` in order, without skipping. |
+| "Provide exactly N non-empty example values" | Give one example for each blank. |
+| "You already have a template with this name." | Choose another name. |
+| "The button needs a full web address, starting with https://" | Enter the complete link. |
+
+See also [Getting templates approved](/templates/approval-tips/).

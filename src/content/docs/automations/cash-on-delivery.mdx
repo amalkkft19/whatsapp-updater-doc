@@ -1,0 +1,33 @@
+---
+title: Cash on delivery
+description: Confirmation and payment reminder messages for cash-on-delivery orders.
+sidebar:
+  order: 3
+---
+
+If your store offers **cash on delivery (COD)**, SendWise can send two messages for those orders.
+
+## How SendWise spots a COD order
+SendWise treats an order as cash on delivery when its payment method's name contains **"cash on delivery"** or **"COD"**. This is the default for Shopify's manual payment method "Cash on Delivery (COD)". If you renamed yours, keep one of those words in the name.
+
+## Cash-on-delivery confirmation
+Sent **instead of** the normal order confirmation when a COD order is placed.
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number |
+| `{{3}}` | Amount due on delivery |
+
+## COD payment reminder
+A reminder for the customer to have the payment ready.
+
+- It's sent **24 hours after the cash-on-delivery confirmation** went out. The wait can't be changed.
+- It only works if the **Cash-on-delivery confirmation** automation is on with an approved template. No confirmation means no reminder.
+- It uses the same three blanks as the confirmation.
+
+:::caution
+The reminder goes out 24 hours after the order, not when the order ships. Write your template so it fits either way, for example "Your order #1001 will be delivered soon. Please have `{{3}}` ready." rather than "is on its way".
+:::
+
+Both are **utility** messages: no marketing opt-in needed.

@@ -1,0 +1,37 @@
+---
+title: Analytics
+description: Revenue, orders and the funnel for every campaign and automation.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+**Analytics** shows what your WhatsApp messages achieve. Choose **Campaigns** or **Automations** at the top, and a date range: **Today**, **Yesterday**, **Last 7 days**, **Last 30 days** (default), **Last 90 days**, **This month**, **Last month** or a **Custom range** of up to 366 days. Days follow your store's time zone.
+
+<Screenshot id="analytics-campaigns" alt="The Analytics page with summary cards, the campaign funnel and campaign table" hint="Analytics, Campaigns view, last 30 days with sample data" />
+
+## Summary
+**Messages sent**, **Attributed orders**, **Attributed revenue**, **Estimated cost** and **Return on spend**, each compared with the period before (for example "▲ 28% vs the previous 30 days").
+
+## The funnel
+**Sent → Delivered → Read → Clicked → Viewed product → Added to cart → Started checkout → Orders**, each as a share of messages sent.
+
+**Delivered** and **Read** show "Waiting for WhatsApp updates" until WhatsApp sends delivery updates for your number.
+
+## Campaign table
+One row per campaign: Sent, Delivered, Read, Clicked, Started checkout, Orders (for example "3 from the message link · 1 used the discount code"), Revenue, Cost and Return. Search campaigns by name.
+
+Campaigns are listed and counted by the date they were **created**.
+
+## How orders are credited
+An order counts for a message when the customer:
+- arrived from the message's **link** and bought, or
+- used the campaign's **discount code**.
+
+If both apply, the link wins. Each order is counted once. Orders from [chat checkout links](/inbox-ai/order-in-chat/) are credited to the chat.
+
+Tracking visits uses the SendWise pixel, which is installed automatically. See [Tracking pixel](/storefront/tracking-pixel/).
+
+## Return on spend
+Revenue divided by message cost, in your store's currency, for example **2.40×**. When currencies differ, SendWise converts using the European Central Bank's daily reference rates and marks the figure "est.".

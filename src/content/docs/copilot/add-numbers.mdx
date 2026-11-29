@@ -1,0 +1,68 @@
+---
+title: Add and verify your number
+description: Add your own or your staff's WhatsApp numbers to the Copilot and choose what each can do.
+sidebar:
+  order: 2
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+Before you can use the Copilot, add your WhatsApp number in SendWise and prove it's yours.
+
+You need your store's WhatsApp connected first. See [Connect WhatsApp](/getting-started/connect-whatsapp/).
+
+## Add a number
+
+1. Open **Copilot** in the SendWise menu.
+2. Under **Add a number**, enter:
+   - **Name**: who it is, for example "Priya (owner)".
+   - **WhatsApp number**: with the country code, for example +1 555 010 7777.
+   - **Permission**: see below.
+3. Click **Add number**.
+
+<Screenshot id="copilot-add-number" alt="The Add a number form on the Copilot page" hint="Copilot page, Numbers section with the Add a number form filled in" />
+
+:::caution
+Add your **personal** number, not the store's WhatsApp number. SendWise refuses the store's own number.
+:::
+
+## Verify it
+
+After you add a number it shows **Waiting for code**, with a banner like **Send code 482913 from +1 555 010 7777**.
+
+1. On the phone with that number, tap **Open WhatsApp with the code filled in**, or send the message *"SendWise copilot code 482913"* to your store's WhatsApp number yourself.
+2. Send it.
+3. Within a few seconds you'll get a WhatsApp reply: **✅ Verified**. The badge on the Copilot page changes to **Verified** after you refresh it.
+
+The code works for 30 minutes. If it expires, click **Get a new code**.
+
+<Screenshot id="copilot-verify-banner" alt="A number waiting for its code, with the Send code banner and the link to open WhatsApp" hint="Member row with 'Waiting for code' badge and the info banner" />
+
+:::note[Why it works this way]
+WhatsApp always tells SendWise which number a message came from. When the code arrives from your number, it proves the phone is yours. Nobody else can verify your number.
+:::
+
+## Permissions
+
+| Permission | Can do |
+|---|---|
+| **Stats only** | Sales, message stats, campaign results and chats waiting for your team. |
+| **Stats and campaigns** | Everything in Stats only, plus drafting campaigns and approving them. |
+
+The first number you add starts as **Stats and campaigns**. Numbers you add later start as **Stats only**. Change a permission any time with the select next to the number.
+
+When you change a number to **Stats only**, any campaign drafts it hasn't approved yet are discarded.
+
+## Remove a number
+
+Click the delete icon next to it. It stops working straight away:
+
+- its messages go to your Inbox like any customer's,
+- any campaign drafts it hasn't approved are discarded,
+- its past activity stays in the **Activity** list.
+
+Numbers and permissions can only be changed here in the app, never by chatting with the Copilot.
+
+## One number, several stores
+
+If you run several stores that share one WhatsApp number, add and verify your number on each store. When you message, the Copilot asks **which shop** you mean, with a button for each. Your choice holds for 24 hours. Type **switch shop** to choose again.

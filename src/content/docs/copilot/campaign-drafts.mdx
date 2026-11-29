@@ -1,0 +1,38 @@
+---
+title: Draft campaigns from WhatsApp
+description: Ask the Copilot for a campaign in plain words and approve it with one tap.
+sidebar:
+  order: 3
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+Numbers with the **Stats and campaigns** permission can ask the Copilot for a campaign, for example:
+
+> *Send the Black Friday offer to VIPs at 7pm tomorrow*
+
+## What happens
+
+1. **The Copilot works out the details.** It picks the template ("Black Friday offer"), the audience (your Shopify segment "VIP customers"), and the time (7:00 PM tomorrow in your store's time zone). If something is unclear, for example two templates could fit, it asks you first.
+2. **It checks everything** the same way the campaign page in the app does: the template is approved, the audience has opted-in customers, the time is in the future, and the discount is valid.
+3. **You get a summary** with **Approve** and **Cancel** buttons. It shows the name, template, audience and how many opted-in customers are in it now, the send time, the discount and the estimated cost, plus the message as customers will see it.
+4. **Tap Approve** to schedule it. You get a confirmation, and the campaign appears on the **Campaigns** page, where you can pause or cancel it like any campaign.
+5. **Tap Cancel** and nothing is sent.
+
+<Screenshot id="copilot-draft-summary" alt="A campaign draft summary in WhatsApp with Approve and Cancel buttons" hint="Owner's phone: the *Campaign draft* summary with buttons, then the 'Approved' confirmation" />
+
+## Discount codes
+
+With a **coupon template**, tell the Copilot the code:
+
+- **A code that already exists in Shopify** (for example BFVIP) is used as it is.
+- **A new code** needs its value too, for example *"new code BF25, 25% off until Sunday"*. The discount is created in Shopify **only when you tap Approve**, so cancelling leaves nothing behind.
+
+## Rules
+
+- Only the number that asked for a draft can approve it.
+- A draft must be approved within a day, and before its send time.
+- A new draft from the same number replaces the previous one that's still waiting.
+- If anything changed since the draft, for example the template is no longer approved, Approve tells you why it couldn't schedule it. Nothing is sent.
+- Product campaigns need products picked, so create those in the app under **Campaigns → Create campaign**.
+- The activity log records who approved each campaign.

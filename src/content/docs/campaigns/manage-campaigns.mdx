@@ -1,0 +1,38 @@
+---
+title: Manage campaigns
+description: Campaign statuses, and how to pause, resume or cancel.
+sidebar:
+  order: 4
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+The **Campaigns** page lists your campaigns, 20 per page, with their audience, template, status, how many were sent, when they were scheduled or created (in store time), and the cost.
+
+<Screenshot id="campaigns-list" alt="The Campaigns list with statuses and actions" hint="Campaigns page: one Scheduled, one Sending, one Sent, one Paused" />
+
+## Statuses
+
+| Status | Meaning |
+|---|---|
+| **Scheduled** | Waiting for its send time. |
+| **Sending** | Messages are going out. |
+| **Sent** | Finished. **Sent (partial)** means some messages failed. **Failed** means none went out. |
+| **Paused** | Stopped by you, or automatically when your WhatsApp quality rating turned Low. |
+| **Cancelled** | Won't send. |
+
+## Actions
+- **Pause**: for **Scheduled** or **Sending** campaigns. Messages not sent yet are held.
+- **Resume**: for **Paused** campaigns. The page shows your current quality rating first. If the scheduled time is still ahead, the campaign goes back to **Scheduled**. Otherwise it sends now to everyone not yet messaged.
+- **Cancel**: for **Scheduled** or **Paused** campaigns.
+
+## Notes you may see
+- **Paused by you**
+- **Paused automatically - your WhatsApp quality rating turned Low**: check [Quality](/results/quality/) before resuming.
+- **N skipped by the frequency cap**
+
+## Why a campaign might be cancelled by itself
+At send time, SendWise cancels a campaign when it can't be sent safely: the template is no longer approved, the segment was deleted or is too big, or nobody in the audience is opted in any more.
+
+## Cost
+Costs are estimates based on WhatsApp's published rates for each customer's country. Before sending, the cost shows with "~". See [Spend](/results/spend/).

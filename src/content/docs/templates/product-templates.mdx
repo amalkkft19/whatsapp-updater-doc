@@ -1,0 +1,35 @@
+---
+title: Product message templates
+description: Templates that show one product, several products, or a swipeable carousel.
+sidebar:
+  order: 4
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+**Product promotion** campaign templates show products with a buy link. When you create one, choose its **Type**. This decides how many products the message shows and where its "Buy now" link goes. You pick the actual products later, when you send the campaign.
+
+| Type | What customers see | Products per send |
+|---|---|---|
+| **Single product (page link)** | The product's photo, name and price. **Buy now** opens the product page. | 1 |
+| **Single product (direct checkout)** | The same, but **Buy now** opens a cart with the product already in it. | 1 specific variant |
+| **Multiple products (text list)** | A list of products with names, prices and links. No button. | 2 to 10 |
+| **Carousel (swipeable product cards)** | Cards customers swipe through, each with a photo, text and its own button. | Exactly the number of cards you set (2 to 10) |
+
+<Screenshot id="carousel-phone" alt="A carousel campaign on a phone with swipeable product cards" hint="Test phone: carousel message with 3 product cards" />
+
+## Single product templates
+- Blanks: `{{1}}` product name, `{{2}}` price, and optionally `{{3}}` the customer's name.
+- Choose an **Example product (for WhatsApp's review)**. It's only used for approval, never sent.
+- The message header shows the product's photo.
+
+## Carousel templates
+- **Number of cards**: 2 to 10. Fixed once approved. Every campaign must then pick exactly that many products, all with photos.
+- **Card text**: the same on every card, up to 160 characters. Must include `{{1}}` (product name). `{{2}}` (price) is optional. It can't start or end with a blank. Default: "Get `{{1}}` for `{{2}}` - tap below to buy."
+- **Button label**: up to 25 characters, default **Buy now**. Opens that card's product.
+- The message body above the cards can use the customer's name.
+
+## Good to know
+- Product templates are written in English (US) and don't offer **Write with AI**.
+- When you connect WhatsApp, SendWise prepares four starters for you: Single product (page link), Single product (direct checkout), Multiple products and Carousel - 3 products.
+- If a campaign includes a discount, prices show the original price crossed out next to the discounted price.

@@ -1,0 +1,43 @@
+---
+title: Templates overview
+description: What message templates are, their statuses, and how to manage them.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+A **template** is a message you write in advance and WhatsApp approves. Every automation and campaign uses one. Templates can contain blanks such as `{{1}}` that SendWise fills in per customer, like their name or order number.
+
+Open **Templates** in the SendWise menu. You'll see three tabs:
+
+- **Automations**: messages sent automatically when something happens in your store.
+- **Campaigns**: messages you send yourself.
+- **Other**: older templates without a purpose. They're read-only and can't be used. This tab only appears if you have any.
+
+<Screenshot id="templates-list" alt="The Message templates page with the Automations tab and template statuses" hint="Templates list, Automations tab: mix of 'Ready to use', 'Waiting for WhatsApp approval', one 'Rejected by WhatsApp'" />
+
+## Statuses
+
+| Status | Meaning |
+|---|---|
+| **Draft - not submitted** | Saved but not sent to WhatsApp yet. |
+| **Waiting for WhatsApp approval** | Submitted. Usually approved within minutes, but it can take up to 24 hours. |
+| **Ready to use** | Approved. It can be used by automations and campaigns. |
+| **Rejected by WhatsApp** | Not approved. The reason is shown. Click **Fix and resubmit**. |
+| **Paused by WhatsApp** | WhatsApp stopped it, usually because of customer feedback. Messages using it won't send until it's active again. |
+
+Statuses update every time you open the page, or when you click **Refresh statuses**.
+
+## Quick start: recommended templates
+On the **Automations** tab, click **Add recommended templates**. SendWise creates and submits a ready-made template, in English (US), for every automation event that doesn't have one yet.
+
+## Template actions
+From the **•••** menu on each template:
+- **Edit**: only drafts and rejected templates can be changed.
+- **Duplicate**: creates a copy as a new draft. Use this to change an approved template: duplicate it, edit the copy, submit it.
+- **Preview**: see the message with sample data.
+- **Delete**: can't be undone. Any automation using the template is switched off.
+
+## Filters
+Filter by event group (automations) or goal (campaigns), search by name, and filter by status or language.

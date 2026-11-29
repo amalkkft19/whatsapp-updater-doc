@@ -1,0 +1,57 @@
+---
+title: Automations overview
+description: Turn on the WhatsApp messages your store sends automatically and choose their templates.
+sidebar:
+  order: 1
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+**Automations** are messages SendWise sends by itself when something happens in your store, such as a new order, a shipment or an abandoned checkout.
+
+Open **Automations** in the SendWise menu. Automations are grouped into **Orders**, **Fulfillment**, **Payments**, **Cart** and **Customer engagement**.
+
+<Screenshot id="automations-page" alt="The Automations page with automation groups, template selects and Enabled switches" hint="Automations page: Orders and Cart groups visible, one automation enabled with an approved template" />
+
+## Turn an automation on
+
+1. Find the automation, for example **Order confirmation**.
+2. Under **WhatsApp template**, choose an approved template made for this event and click **Assign template**. This also switches the automation on.
+3. Check the **Status** switch shows **Enabled**. Use **Preview** to see the message.
+
+If there's no approved template for it yet, you'll see "No approved … templates yet". Click **Create one**, or use **Add recommended templates** on the Templates page. See [Templates](/templates/overview/).
+
+To stop an automation, switch it to **Disabled**.
+
+## All automations
+
+| Automation | When it sends | Type |
+|---|---|---|
+| **Order confirmation** | Right after an order is placed (not for cash-on-delivery orders) | Utility |
+| **Cash-on-delivery confirmation** | Instead of the order confirmation, for cash-on-delivery orders | Utility |
+| **Fulfillment & tracking** | When an order ships | Utility |
+| **Payment confirmation** | When payment is captured | Utility |
+| **Refund confirmation** | When a refund is issued | Utility |
+| **COD payment reminder** | 24 hours after a cash-on-delivery confirmation was sent | Utility |
+| **Abandoned cart reminder** | When a checkout isn't completed within the wait you choose | Marketing |
+| **Review request** | A number of days after an order ships | Marketing |
+| **Back-in-stock alert** | When a product a customer asked about is back in stock | Marketing |
+
+Details: [Order updates](/automations/order-updates/), [Cash on delivery](/automations/cash-on-delivery/), [Abandoned cart](/automations/abandoned-cart/), [Review requests](/automations/review-requests/), [Back-in-stock alerts](/automations/back-in-stock/).
+
+:::caution[Welcome message]
+You may see a **Welcome message** with a **Not yet automated** badge. Nothing sends it yet, so there's no need to set it up.
+:::
+
+## Rules every automation follows
+
+- It only sends when it's **Enabled** and its template is **approved**.
+- It needs the customer's **phone number with a country code**, taken from the order, the customer, or the shipping or billing address. Without one, nothing is sent.
+- If the customer's name is missing, "there" is used ("Hi there").
+- **Utility** messages, the order updates, go to every customer with a phone number.
+- **Marketing** messages only go to customers who **opted in**. Back-in-stock alerts are the exception: the customer asked for that one alert.
+- Order messages with an image header use the photo of the product that was bought, when there is one.
+
+## Results
+
+Each automation shows "Last 30 days: N sent", plus orders and revenue for back-in-stock alerts and review requests. See [Automation results](/automations/automation-results/).

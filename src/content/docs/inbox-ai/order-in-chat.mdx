@@ -1,0 +1,37 @@
+---
+title: Orders in the chat
+description: Customers tell you what they want on WhatsApp, the AI prepares the order, and one tap gives them a checkout link.
+sidebar:
+  order: 6
+---
+
+import Screenshot from "../../../components/Screenshot.astro";
+
+Some customers would rather order by message than browse your store. With the AI assistant on, a customer can write something like *"the blue linen shirt in M, 2 please"* and get a ready order summary.
+
+## How it works
+
+1. **The customer asks for a product** with a size, colour or quantity.
+2. **The AI finds the exact item** in your store. If several match, it asks which one. It checks stock and price with Shopify.
+3. **The AI prepares an order summary.** Prices and totals always come from Shopify, never from the AI. For example: *"2 × Blue Linen Shirt (M) at $45.00 each. Total: $90.00 + shipping, shown at checkout."*
+4. **You check it in the Inbox.** Order summaries are always drafts, never sent automatically.
+5. **You send it unedited.** The customer gets it with **Confirm order** and **Cancel** buttons.
+6. **The customer taps Confirm order** and receives a checkout link with the items already in the cart. If they tap **Cancel**, they're told nothing was ordered.
+7. **The customer pays at checkout.** Only then is an order created in Shopify. Sales from these links count as revenue from WhatsApp on your dashboard.
+
+<Screenshot id="order-in-chat-draft" alt="An AI order summary draft in the Inbox with the note about Confirm and Cancel buttons" hint="Inbox thread: customer asks for a product, AI suggestion card with the order summary" />
+
+<Screenshot id="order-in-chat-phone" alt="The customer's WhatsApp showing the order summary with Confirm order and Cancel buttons, then the checkout link" hint="Test phone: summary with buttons, then the checkout link message" />
+
+## Limits
+
+- Up to 10 different items, at most 10 of each, and 20 pieces in total.
+- Only products for sale in your online store that are in stock (or allowed to sell when out of stock).
+- The summary must be sent **unedited** to carry the buttons. If you edit it, it goes as a plain message and the order is dropped.
+- A second tap, or a tap on an old summary, does nothing.
+
+## Good to know
+
+- The AI never asks for payment details and never offers a discount.
+- Nothing is reserved. Stock is checked again at checkout by Shopify.
+- Cash on delivery isn't available for chat orders yet. Customers pay at checkout with your store's normal payment methods.

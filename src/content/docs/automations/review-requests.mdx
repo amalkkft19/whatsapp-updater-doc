@@ -1,0 +1,30 @@
+---
+title: Review requests
+description: Ask customers for a review a few days after their order ships.
+sidebar:
+  order: 5
+---
+
+SendWise can ask customers to review their purchase some time after the order ships.
+
+## Set the wait
+Choose on the **Automations** page: **1 day after it ships**, **3 days after it ships** (default), **7 days after it ships** or **14 days after it ships**.
+
+## The message
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number |
+
+### Buttons
+- **The product they bought (automatic)**: opens the product's page, where review apps such as Judge.me or Loox show their review form. If the product is no longer available, it opens your products page.
+- **A custom link**, for example "Review us on Google".
+- You can use up to **two** link buttons. Where each button goes is fixed when WhatsApp approves the template.
+
+## When it's skipped
+- If the order was **cancelled**, **fully refunded** or deleted by then.
+- If the customer hasn't **opted in** to marketing. Review requests are marketing messages and count toward your frequency cap.
+
+## Results
+Clicks and orders from review requests are tracked. See [Automation results](/automations/automation-results/).

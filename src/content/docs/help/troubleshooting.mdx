@@ -1,0 +1,46 @@
+---
+title: Troubleshooting
+description: Fixes for the most common problems.
+sidebar:
+  order: 2
+---
+
+## An automation isn't sending
+Home shows a banner like **"Order confirmation" isn't sending**, with the reason:
+
+| Reason | Fix |
+|---|---|
+| its template is still waiting for WhatsApp's approval | Wait, then click **Refresh statuses** on the Templates page. |
+| its template was rejected by WhatsApp | Open the template, read the reason, fix it and resubmit. See [Getting templates approved](/templates/approval-tips/). |
+| its template was paused by WhatsApp | Duplicate it, improve it and submit the copy. |
+| its template hasn't been submitted to WhatsApp | Open it and click **Submit for approval**. |
+| it has no template | Assign an approved template on the Automations page. |
+
+## A customer didn't get a message
+1. **Is there a phone number?** It must be on the order, customer or address, and include the country code (starting with **+**).
+2. **Is it a marketing message?** Abandoned cart reminders, review requests and campaigns need the customer to be **Opted in**. Check their contact page.
+3. **Did the message fail?** Check **Recent messages** on Home, or the conversation in the Inbox. Failed messages show the error.
+4. **Frequency cap?** Campaign recipients at the cap are skipped. See [Quality](/results/quality/).
+
+## "Delivered" and "Read" show "—"
+WhatsApp hasn't sent delivery updates for your number yet. They start arriving after your first messages are delivered.
+
+## The opt-in widget step won't tick
+Make sure **WhatsApp opt-in** is switched on under **App embeds** in your **live** theme, and that you clicked **Save**. Then click **Check again** on Home.
+
+## The chat button doesn't show
+- WhatsApp must be connected in SendWise.
+- **WhatsApp chat button** must be on under **App embeds**, and saved.
+- Check **Show on mobile** / **Show on desktop**.
+
+## A campaign was paused
+If its note says **Paused automatically - your WhatsApp quality rating turned Low**, open [Quality](/results/quality/) to see what happened before resuming.
+
+## A customer was opted out by mistake
+Customers who reply "stop", "cancel", "unsubscribe" or "opt out" are opted out automatically. They can opt in again through the opt-in widget on your store.
+
+## The AI isn't replying
+Check the banner on the **AI assistant** page. The mode might be **Off**, it might be within business hours with **Auto-reply only outside business hours** on, or the budget might be used up. Also check the conversation doesn't show **AI paused** or **Handed off**.
+
+## Still stuck?
+[Contact support](/help/contact-support/).

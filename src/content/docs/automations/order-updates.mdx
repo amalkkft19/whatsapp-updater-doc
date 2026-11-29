@@ -1,0 +1,59 @@
+---
+title: Order updates
+description: Order confirmation, shipping and tracking, payment and refund messages.
+sidebar:
+  order: 2
+---
+
+Order updates keep customers informed after they buy. They're **utility** messages, so they go to every customer with a phone number on the order, without needing marketing opt-in.
+
+Each template has blanks that SendWise fills in. They're listed for each message below.
+
+## Order confirmation
+Sent right after a customer places an order. Cash-on-delivery orders get the [cash-on-delivery confirmation](/automations/cash-on-delivery/) instead.
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number, e.g. #1001 |
+| `{{3}}` | Order total |
+
+*Example: "Hi Jamie, thanks for your order #1001! Total: $49.99. We'll message you when it ships."*
+
+## Fulfillment & tracking
+Sent when an order ships. It also goes out when the order has no tracking.
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number |
+| `{{3}}` | The tracking link, or the tracking number if there's no link, or the order status page if there's neither |
+
+Two starter versions are available when you create the template: **Standard** and **Concise**.
+
+## Payment confirmation
+Sent when payment for an order is captured.
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number |
+| `{{3}}` | Amount paid |
+
+## Refund confirmation
+Sent when a refund is issued.
+
+| Blank | Filled with |
+|---|---|
+| `{{1}}` | Customer name |
+| `{{2}}` | Order number |
+| `{{3}}` | Refund amount (or the order total if Shopify doesn't give one) |
+
+:::note
+A refund message is only sent if SendWise saw the order, with a phone number, when it was placed or paid. Orders from before you installed SendWise don't get one.
+:::
+
+## Good to know
+- Order update templates are plain messages without buttons. WhatsApp treats them as transactional.
+- Messages send within moments of the event in Shopify.
+- If you change a template, the new one applies to orders from then on.
